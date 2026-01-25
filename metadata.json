@@ -1,0 +1,8 @@
+{
+  "name": "NEXT @ UBC - New Experience with Christ",
+  "description": "A vibrant community for Indonesian youth at UBC to encounter Christ through worship, Bible study, and fellowship.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
