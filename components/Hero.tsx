@@ -16,7 +16,7 @@ const Hero: React.FC = () => {
       <div 
         className="absolute inset-0 z-0"
         style={{
-          backgroundImage: "url('/main.jpg')",
+          backgroundImage: "url('/main.JPG')",
           backgroundSize: 'cover',
           backgroundPosition: 'center'
         }}
