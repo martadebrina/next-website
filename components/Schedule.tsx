@@ -15,7 +15,7 @@ const Schedule: React.FC = () => {
     },
     {
       title: "Sunday Service",
-      day: "Every Sunday",
+      day: "Every 2nd and 4th Sunday of the Month",
       time: "11:00 AM - 1:00 PM",
       location: "VST, 6015 Walter Gage Rd",
       description: "A time of worship and spiritual recharge. Join us for sermons, heartfelt worship, and a welcoming space for all Indonesian youth at UBC.",
