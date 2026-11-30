@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/wintercamp", "destination": "/wintercamp/index.html" }
+  ]
+}
