@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 
-const TALLY_SRC = 'https://tally.so/embed/xVY7VJ?alignLeft=1&hideTitle=1&dynamicHeight=1';
+const TALLY_SRC = 'https://tally.so/embed/xVY7VJ?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1';
 
 declare global {
   interface Window {
