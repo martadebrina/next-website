@@ -16,7 +16,7 @@ const WHero: React.FC<WHeroProps> = ({ onRegisterClick }) => (
 
     <div className="relative z-10 flex flex-col items-center text-center px-6 mt-16 lg:mt-[112px]">
       <p className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-white/90 uppercase text-[11px] md:text-[13px] tracking-[0.24em] font-medium">
-        <span>Feb 14&ndash;16, 2027</span>
+        <span>Feb 13&ndash;15, 2027</span>
         <Asterisk className="w-[13px] h-[13px] text-brand-sky" />
         <span>Kawkawa Camp and Retreat, Hope, BC</span>
       </p>

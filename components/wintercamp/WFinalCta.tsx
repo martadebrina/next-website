@@ -12,7 +12,7 @@ const WFinalCta: React.FC<WFinalCtaProps> = ({ onRegisterClick }) => (
       Come be renewed with us<span className="not-italic text-brand-gold">.</span>
     </h2>
     <p className="mt-5 lg:mt-[22px] flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-brand-navy uppercase text-[11px] lg:text-[13px] tracking-[0.24em] font-medium">
-      <span>Feb 14&ndash;16, 2027</span>
+      <span>Feb 13&ndash;15, 2027</span>
       <Asterisk className="w-[13px] h-[13px] text-brand-lime" />
       <span>Kawkawa Camp and Retreat, Hope, BC</span>
     </p>
