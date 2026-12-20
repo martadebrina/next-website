@@ -9,7 +9,7 @@ const WNav: React.FC<WNavProps> = ({ onRegisterClick }) => (
   <nav className="relative z-10 w-full max-w-[1428px] mx-auto px-6 pt-6 lg:pt-[53px] flex items-center justify-between">
     <div className="flex items-center">
       <a href="#top" aria-label="27 Winter Camp">
-        <img src="/wintercamp/wordmark.png" alt="27 Winter Camp" className="logo-white h-[30px] lg:h-[36px] w-auto" />
+        <img src="/wintercamp/wordmark.webp" alt="27 Winter Camp" className="logo-white h-[30px] lg:h-[36px] w-auto" />
       </a>
       <div className="hidden md:flex items-center ml-[52px] gap-[32px] text-white/90 text-[17px] font-normal">
         <a href="#speakers" className="hover:text-brand-gold transition-colors">Speakers</a>

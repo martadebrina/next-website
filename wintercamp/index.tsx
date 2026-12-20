@@ -1,6 +1,7 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import WinterCampApp from './WinterCampApp';
+import './wintercamp.css';
 
 const rootElement = document.getElementById('root');
 if (!rootElement) {

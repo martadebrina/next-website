@@ -4,7 +4,7 @@ import { Asterisk } from './icons';
 const WScripture: React.FC = () => (
   <section className="bg-brand-cream px-6 pt-10 lg:pt-[60px] pb-24 lg:pb-[150px]">
     <figure className="max-w-[920px] mx-auto text-center">
-      <img src="/wintercamp/wordmark.png" alt="27 Winter Camp" className="mx-auto w-[260px] md:w-[340px] lg:w-[400px] h-auto" />
+      <img src="/wintercamp/wordmark.webp" alt="27 Winter Camp" className="mx-auto w-[260px] md:w-[340px] lg:w-[400px] h-auto" />
       <div className="mt-12 lg:mt-[68px] flex items-center justify-center gap-3" aria-hidden="true">
         <span className="w-[48px] h-[2px] rounded-full bg-brand-gold" />
         <Asterisk className="w-[18px] h-[18px] text-brand-sky" strokeWidth={3} />
